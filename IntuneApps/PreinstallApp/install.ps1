@@ -21,6 +21,7 @@ Log "TempDir: $TempDir"
 Log "TempDir: $TempDir"
 Log "TempDir: $TempDir"
 Log "TempDir: $TempDir"
+Log "TempDir: $TempDir"
 if (!(Test-Path $TempDir)) {
     Log "TempDir does not exist. Creating..."
     New-Item -ItemType Directory -Path $TempDir | Out-Null
