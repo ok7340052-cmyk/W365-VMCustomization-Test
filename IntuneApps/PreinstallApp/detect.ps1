@@ -10,5 +10,6 @@ if (-not $dotnet) {
 }
 
 Write-Output 'updated'
+Write-Output 'updated'
 Write-Output 'Detected: dotnet'
 exit 0

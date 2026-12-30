@@ -10,6 +10,7 @@ if (-not $git) {
 
 
 Write-Output 'updated'
+Write-Output 'updated'
 Write-Output 'Detected: git'
 
 exit 0

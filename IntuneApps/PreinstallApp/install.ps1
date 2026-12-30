@@ -19,6 +19,7 @@ function Log {
 $TempDir = $env:TEMP
 $TempDir = $env:TEMP
 $TempDir = $env:TEMP
+$TempDir = $env:TEMP
 
 if (!(Test-Path $TempDir)) {
     Log "TempDir does not exist. Creating..."
