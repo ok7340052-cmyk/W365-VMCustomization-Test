@@ -19,6 +19,7 @@ $TempDir = $env:TEMP
 $TempDir = $env:TEMP
 $TempDir = $env:TEMP
 $TempDir = $env:TEMP
+$TempDir = $env:TEMP
 
 function Test-CommandExists {
     param([string]$cmd)
